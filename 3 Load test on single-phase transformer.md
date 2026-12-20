@@ -1,5 +1,5 @@
 ## Exp. No. 3
-**Date:**  
+**Date:**  20-12-2026
 
 ## LOAD TEST ON SINGLE-PHASE TRANSFORMER
 
@@ -19,9 +19,13 @@ https://ems-iitr.vlabs.ac.in/exp/circuit-parameters-oc-test/index.html
 
 # Tabulation /Graph
 
+<img width="1642" height="522" alt="image" src="https://github.com/user-attachments/assets/3cadbadb-eacb-41ec-a0eb-516eda4ff6eb" />
+<img width="380" height="430" alt="image" src="https://github.com/user-attachments/assets/2cfbffc2-aa6b-4eb2-aa28-7b0a70669065" />
 
 # Sample images 
 
+<img width="1673" height="792" alt="image" src="https://github.com/user-attachments/assets/ed1dc40e-1690-49b6-8cf7-2cb081f9aaf4" />
+
 
 # Result
-
+Thus, load test on single-phase transformer has been successfully implemented and verified.
