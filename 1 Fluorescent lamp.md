@@ -1,5 +1,5 @@
 ## Exp. No. 1
-**Date:**  
+**Date:** 20-12-2026 
 
 ## FFLUORESCENT LAMP
 <img width="1544" height="944" alt="image" src="https://github.com/user-attachments/assets/f2c4ece6-23d7-4090-9712-417a76cdc0f7" />
@@ -17,9 +17,10 @@ https://ebootathon.com/labs/beta/ec/MeasurementAndInstrumentation/exp5/index.htm
 
 ## Tabulation / Graph 
 
+<img width="475" height="580" alt="image" src="https://github.com/user-attachments/assets/08a712b6-3ed5-4583-8ac4-c3030c6330a3" />
 
-
-## Sample images 
+<img width="462" height="568" alt="image" src="https://github.com/user-attachments/assets/631897e7-e905-4d3e-9a63-da1852a473d7" />
 
 
 ## Result
+Hence, fluorescent lamp has been successfully simulated and verified.
