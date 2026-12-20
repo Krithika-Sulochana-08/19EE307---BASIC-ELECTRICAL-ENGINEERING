@@ -1,5 +1,5 @@
 ## Exp. No. 6
-**Date:**  
+**Date:**  20-12-2026
 
 ## Speed Control of slip-ring Induction motor
 
@@ -17,12 +17,17 @@ To perform the speed control test on slip ring induction motor by rotor resistan
 
 # Circuit Diagram in software
 
+<img width="1142" height="752" alt="image" src="https://github.com/user-attachments/assets/4abf6dc0-457b-4e79-baa5-69fa75a2af7a" />
 
 
 # Output Graph / Tabulation
 
+<img width="486" height="343" alt="image" src="https://github.com/user-attachments/assets/2cddbf9f-504c-4566-9148-ac78169d9550" />
+
 
 # Sample images
 
+<img width="342" height="375" alt="image" src="https://github.com/user-attachments/assets/98e10a9b-f859-4076-bcf2-c91061d3d9e2" />
 
 # Result
+Thus, Speed control of slip ring induction motor is successfully implemented and verified. 
