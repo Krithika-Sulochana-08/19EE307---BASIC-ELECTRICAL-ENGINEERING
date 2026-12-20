@@ -12,8 +12,11 @@ https://ebootathon.com/labs/beta/ec/MeasurementAndInstrumentation/exp5/index.htm
 
 ## Circuit Diagram
 
+<img width="917" height="567" alt="image" src="https://github.com/user-attachments/assets/e65788eb-6bd8-4379-bef5-00441def61d6" />
+
 
 ## Tabulation / Graph 
+
 
 
 ## Sample images 
