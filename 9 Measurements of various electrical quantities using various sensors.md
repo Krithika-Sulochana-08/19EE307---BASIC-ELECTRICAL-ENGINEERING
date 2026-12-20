@@ -134,12 +134,23 @@ Self heating: The very small cross-sectional areas in the sensing elements will 
 
 # Circuit Diagram in software
 
+<img width="622" height="771" alt="image" src="https://github.com/user-attachments/assets/b1c77842-981b-4c8f-81af-fd2791744c90" />
 
 
 # Output Graph / Tabulation
 
+<img width="962" height="627" alt="image" src="https://github.com/user-attachments/assets/5f868236-2435-4e0b-b886-58ab3f6adb4d" />
+
 
 # Sample images
 
+<img width="1247" height="886" alt="image" src="https://github.com/user-attachments/assets/6dc00498-935e-4ed8-af35-11141211a736" 
+
+<img width="1292" height="867" alt="image" src="https://github.com/user-attachments/assets/2373186b-edc7-4c65-a968-8dd6407164b0" />
+
+<img width="1211" height="841" alt="image" src="https://github.com/user-attachments/assets/e5bbc62d-29d4-44b9-83f7-35171dd92215" />
+
+<img width="1212" height="866" alt="image" src="https://github.com/user-attachments/assets/b9a40f70-21eb-45c8-96b1-663e36fcb192" />
 
 # Result
+Thus, working principle of RTD has been successfully implemented and verified.
