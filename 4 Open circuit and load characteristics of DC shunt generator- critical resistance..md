@@ -1,5 +1,5 @@
 ## Exp. No. 4
-**Date:**  
+**Date:**  20-12-2026
 
 ## Open circuit and load characteristics of DC shunt generator- critical resistance.
 
@@ -17,12 +17,18 @@ To study the load characterstics of DC Shunt Generator. Draw the internal charac
 
 # Circuit Diagram in software
 
+<img width="1666" height="772" alt="image" src="https://github.com/user-attachments/assets/252041db-3813-4218-b4ba-12260e828ff4" />
 
 
 # Output Graph / Tabulation
 
+<img width="1600" height="603" alt="image" src="https://github.com/user-attachments/assets/bddfc2e4-0694-49a9-b64b-95f84089f492" />
+
 
 # Sample images
 
+<img width="375" height="427" alt="image" src="https://github.com/user-attachments/assets/68f3b6f9-8f41-4db7-bd7b-f39ab7ad7dfd" />
+
 
 # Result
+Thus, Open circuit and load characteristics of DC shunt generator- critical resistance has been successfully implemented and verified.
