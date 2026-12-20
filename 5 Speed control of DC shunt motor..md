@@ -1,5 +1,5 @@
 ## Exp. No. 5
-**Date:**  
+**Date:**  20-12-2026
 
 ## Speed control of DC shunt motor.
 
@@ -18,12 +18,19 @@ To study the speed control of D.C. Shunt motor by armature control method. Draw 
 
 # Circuit Diagram in software
 
+<img width="1317" height="778" alt="image" src="https://github.com/user-attachments/assets/9a85fd2f-15b8-46b7-8d64-4de98e7316c1" />
 
 
 # Output Graph / Tabulation
 
+<img width="390" height="376" alt="image" src="https://github.com/user-attachments/assets/5492cd36-c719-40fb-99d8-897a27a932a9" />
+
 
 # Sample images
 
+<img width="737" height="362" alt="image" src="https://github.com/user-attachments/assets/146b942d-d49a-4567-b4f7-83ef986f05fb" />
+
 
 # Result
+
+Thus, speed control of DC Shunt motor is successfully implemented and verified.
